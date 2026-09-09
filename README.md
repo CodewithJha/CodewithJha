@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Priyanshu Jha
 
-**AI Engineer Intern @ Dronahq | Backend Dev Intern @ Ekacare** | Building Production Level AI Systems Using Python, Langchain and Langrapgh
+**Fe//ow @Lucknow AI Labs | AI Engineer Intern @ Dronahq | Backend Dev Intern @ Ekacare** | Building Production Level AI Systems Using Python, Langchain and Langrapgh
 
 ---
 
