@@ -1,114 +1,73 @@
-<div align="center">
-
-# 👋 Hi, I'm Priyanshu Jha
-
-**Fe//ow @Lucknow AI Labs | AI Engineer Intern @ Dronahq | Backend Dev Intern @ Ekacare** | Building Production Level AI Systems Using Python, Langchain and Langrapgh
-
----
-
-## 🛠️ Tech Stack & Skills
-
-### **Databases & Data Warehouses**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Amazon Redshift](https://img.shields.io/badge/Amazon%20Redshift-8C4FFF?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### **Data Processing & Streaming**
-![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apache-kafka&logoColor=white)
-
-### **Cloud & Infrastructure**
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=FF9900)
-![S3](https://img.shields.io/badge/Amazon%20S3-569A31?style=for-the-badge&logo=amazon-s3&logoColor=white)
-![EC2](https://img.shields.io/badge/Amazon%20EC2-FF9900?style=for-the-badge&logo=amazon-ec2&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-### **Languages & Tools**
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-### **Visualization & BI**
-![Redash](https://img.shields.io/badge/Redash-FB542B?style=for-the-badge&logo=redash&logoColor=white)
-
----
-
-## 📊 GitHub Stats & Activity
+<!-- Hand-made animated SVGs: see scripts/build_profile_svgs.py. No third-party widgets. -->
 
 <div align="center">
-  
-![GitHub Streak](https://streak-stats.demolab.com/?user=CodewithJha&theme=radical&hide_border=true&background=0D1117&ring=0EA5E9&fire=0EA5E9&currStreakLabel=0EA5E9)
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/hero-dark.svg">
+    <img src="assets/v2/hero-light.svg" width="100%" alt="Priyanshu Jha, Developer Relations, Community and AI tooling, from Lucknow, India">
+  </picture>
 
-![GitHub Stats](https://raw.githubusercontent.com/CodewithJha/CodewithJha/main/assets/metrics.svg)
-
+  <p>
+    <a href="https://x.com/Codewithjha"><b>X</b></a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/codewithjha"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+    <a href="https://medium.com/@CodewithJha"><b>Medium</b></a> &nbsp;·&nbsp;
+    <a href="mailto:priyanshujha254@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
+    <a href="https://aicommunity.lucknow.dev"><b>AI Community Lucknow</b></a> &nbsp;·&nbsp;
+    <a href="https://lucknowai.github.io/"><b>Lucknow AI Labs</b></a>
+  </p>
 </div>
 
----
+<br>
 
-## 🔥 Featured Projects
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/boot-dark.svg">
+  <img src="assets/v2/boot-light.svg" width="100%" alt="Boot log: Developer Relations, Community and Developer Advocacy. Co-organizer of AI Community Lucknow and Lucknow AI Labs since Aug 2025. 15+ developer events. 7,000+ Commudle members and 3,000+ LinkedIn followers. Lucknow AI Labs Fellow, Jun to Jul 2026. Mutiny: 11 external contributors, 1st Place Overall at Iris Hacks IV. Backend Development Intern at Eka.Care, Jan to Mar 2026. B.Tech CSE (AI and Data Science), KMCLU, 2023 to 2027. Open to DevRel, community and developer advocacy roles.">
+</picture>
 
-### **LinkedIn Scraper (Personal Job Pipeline)**
-**Playwright + Express | CSV exports**
-- Automated LinkedIn job scraping runs + simple UI to trigger runs/download exports
-- Multi-keyword search + time filters (past 24h / past week)
+### `01` &nbsp;things I build and maintain
 
-[![Repo](https://img.shields.io/badge/Repo-linkedin--scrapper-0EA5E9?style=for-the-badge)](https://github.com/CodewithJha/linkedin-scrapper)
-![Stars](https://img.shields.io/github/stars/CodewithJha/linkedin-scrapper?style=social)
+<p align="center">
+  <a href="https://github.com/CodewithJha/mutiny"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/mutiny-dark.svg">
+    <img src="assets/v2/mutiny-light.svg" width="400" alt="Mutiny: behavioral fuzz testing for AI agents. 11 external contributors. 1st Place Overall, Iris Hacks IV.">
+  </picture></a>
+  <a href="https://github.com/CodewithJha/leanci"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/leanci-dark.svg">
+    <img src="assets/v2/leanci-light.svg" width="400" alt="LeanCI: dependency-aware AI PR review as a GitHub Action. One measured PR went from 22,601 to 9,405 tokens of review context. Social Blitz Prize Winner.">
+  </picture></a>
+  <a href="https://github.com/CodewithJha/lucknowstartupmap"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/startup-map-dark.svg">
+    <img src="assets/v2/startup-map-light.svg" width="400" alt="Lucknow Startup Map: 148+ Lucknow organizations in one interactive map.">
+  </picture></a>
+  <a href="https://github.com/CodewithJha/linkedin-scrapper"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/linkedin-scrapper-dark.svg">
+    <img src="assets/v2/linkedin-scrapper-light.svg" width="400" alt="LinkedIn Scrapper: open-source job pipeline, Playwright search to CSV exports.">
+  </picture></a>
+</p>
 
-### **AI CloudOps**
-**Python | FastAPI dashboard + Tkinter GUI**
-- Modular CloudOps tooling with safe `.env` config (no secrets committed)
-- Web dashboard + desktop GUI structure for extending features
+### `02` &nbsp;the community I help run
 
-[![Repo](https://img.shields.io/badge/Repo-AI--Cloudops-0EA5E9?style=for-the-badge)](https://github.com/CodewithJha/AI-Cloudops)
-![Stars](https://img.shields.io/github/stars/CodewithJha/AI-Cloudops?style=social)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/community-dark.svg">
+  <img src="assets/v2/community-light.svg" width="100%" alt="Community: 15+ developer events, 7,000+ Commudle members and 3,000+ LinkedIn followers across AI Community Lucknow and Lucknow AI Labs, 1,900+ WhatsApp members at Lucknow AI Labs. Build with AI – Lucknow Edition: 447 registrations. Hack-e-Awadh: 238 teams in under 6 days. Hacktoberfest Hack Day Lucknow, an MLH event, Oct 2026. Partners: Paytm, JetBrains, Commudle, MacroVision AI, gen.xyz.">
+</picture>
 
----
+### `03` &nbsp;what I work with
 
-## 🏆 Achievements & Certifications
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/v2/skills-dark.svg">
+  <img src="assets/v2/skills-light.svg" width="100%" alt="Skills. Community: community building, developer advocacy, event production, hackathons, workshops, speakers. Content: technical writing, 10+ articles, content strategy, partnerships, open source. Build: Python, FastAPI, AI agents, RAG, Kafka, PostgreSQL, Docker, TypeScript.">
+</picture>
 
-![HackerRank](https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)
-![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
-![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
+### `04` &nbsp;what just left the station
 
-- 🥇 **SQL Mastery**: Top 5% on HackerRank SQL Challenges
-- 🏅 **Data Engineering**: Building production-grade ETL pipelines at Ekacare
-- 📚 **Continuous Learning**: Late-night coding sessions (1-2 AM) mastering new technologies
+<img src="assets/v2/departures.svg" width="100%" alt="Railway-style departures board listing my most recently pushed public repositories">
 
----
-
-## 📈 GitHub Contribution Graph
-
-<div align="center">
-
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=CodewithJha&theme=radical&hide_border=true&bg_color=0D1117&color=0EA5E9&line=0EA5E9&point=ffffff)
-
-</div>
-
----
-
-## 🤝 Let's Connect!
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/codewithjha)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodewithJha)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@Codewithjha)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:priyanshujha254@gmail.com)
-[![Ekacare](https://img.shields.io/badge/Ekacare-Internship-0EA5E9?style=for-the-badge)](https://www.eka.care)
-
-</div>
-
----
+<br>
 
 <div align="center">
-
-![Visitors](https://komarev.com/ghpvc/?username=CodewithJha&color=0EA5E9&style=for-the-badge&label=Profile+Views)
-
-**📍 Lucknow, India** | **🚀 Seeking Backend & AI Engineering Roles 2026**
-
-*Transitioning from Backend Development to Data Engineering | Building scalable ETL pipelines | SQL Wizard | Kafka Enthusiast*
-
-**⚡ Fun Fact**: I code best between 1-2 AM when the world is quiet and data flows smoothly! 🌙
-
+  <sub>
+    Looking for <b>Developer Relations</b>, <b>Community</b> and <b>Developer Advocacy</b> roles ·
+    say hi on <a href="https://x.com/Codewithjha">X</a> or <a href="mailto:priyanshujha254@gmail.com">email</a><br>
+    every animation here is a hand-written SVG in <a href="assets/v2">assets/v2</a>, built by <a href="scripts/build_profile_svgs.py">one Python script</a>
+  </sub>
 </div>

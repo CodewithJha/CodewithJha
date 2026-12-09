@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Priyanshu Jha - Developer Relations, Community, AI tooling. Lucknow, India."><title>Priyanshu Jha - Developer Relations, Community, AI tooling. Lucknow, India.</title><style>.mono{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace} .sans{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif}.ink{fill:#e8edf4} .muted{fill:#8b97a8}@media (prefers-reduced-motion: reduce){*{animation:none!important}}
+    .draw{stroke-dasharray:1200;stroke-dashoffset:1200;animation:draw 3.2s ease-out forwards}
+    .d2{animation-delay:.6s} .d3{animation-delay:1.2s} .d4{animation-delay:1.8s}
+    @keyframes draw{to{stroke-dashoffset:0}}
+    .rise{opacity:0;transform:translateY(14px);animation:rise .9s cubic-bezier(.2,.7,.2,1) forwards}
+    @keyframes rise{to{opacity:1;transform:none}}
+    .tw{animation:tw 3s ease-in-out infinite}
+    @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+    .cyc{opacity:0;animation:cyc 12s linear infinite}
+    @keyframes cyc{0%{opacity:0;transform:translateY(8px)}3%,30%{opacity:1;transform:none}33%,100%{opacity:0;transform:translateY(-8px)}}
+    .glow{animation:glow 4s ease-in-out infinite}
+    @keyframes glow{0%,100%{opacity:.35}50%{opacity:.8}}
+    .cur{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+    </style>
+    <rect width="900" height="300" rx="18" fill="#0b0f17"/>
+    <defs><pattern id="g" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#1f2a3c" stroke-width="1"/></pattern>
+      <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#0b0f17" stop-opacity="1"/>
+      <stop offset=".55" stop-color="#0b0f17" stop-opacity=".2"/><stop offset="1" stop-color="#0b0f17" stop-opacity=".9"/></linearGradient></defs>
+    <rect width="900" height="300" rx="18" fill="url(#g)" opacity=".7"/>
+    <rect width="900" height="300" rx="18" fill="url(#fade)"/>
+    <circle cx="635" cy="52" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:1.95s"/><circle cx="507" cy="38" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:1.75s"/><circle cx="729" cy="68" r="0.8" fill="#e8edf4" class="tw" style="animation-delay:0.26s"/><circle cx="684" cy="31" r="1" fill="#e8edf4" class="tw" style="animation-delay:0.27s"/><circle cx="687" cy="29" r="0.8" fill="#e8edf4" class="tw" style="animation-delay:2.84s"/><circle cx="792" cy="29" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:0.15s"/><circle cx="583" cy="25" r="1" fill="#e8edf4" class="tw" style="animation-delay:0.87s"/><circle cx="543" cy="44" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:1.68s"/><circle cx="819" cy="60" r="0.8" fill="#e8edf4" class="tw" style="animation-delay:1.74s"/><circle cx="797" cy="62" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:0.29s"/><circle cx="834" cy="30" r="0.8" fill="#e8edf4" class="tw" style="animation-delay:1.86s"/><circle cx="724" cy="150" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:2.33s"/><circle cx="708" cy="130" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:0.90s"/><circle cx="876" cy="60" r="1" fill="#e8edf4" class="tw" style="animation-delay:0.25s"/><circle cx="623" cy="148" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:2.63s"/><circle cx="843" cy="128" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:1.83s"/><circle cx="507" cy="44" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:0.49s"/><circle cx="645" cy="52" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:1.27s"/><circle cx="812" cy="33" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:1.02s"/><circle cx="649" cy="141" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:0.21s"/><circle cx="517" cy="83" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:2.09s"/><circle cx="503" cy="29" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:1.94s"/><circle cx="818" cy="128" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:2.15s"/><circle cx="812" cy="102" r="0.8" fill="#e8edf4" class="tw" style="animation-delay:2.82s"/><circle cx="651" cy="57" r="0.8" fill="#e8edf4" class="tw" style="animation-delay:1.48s"/><circle cx="581" cy="87" r="1" fill="#e8edf4" class="tw" style="animation-delay:2.22s"/><circle cx="673" cy="114" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:0.24s"/><circle cx="699" cy="116" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:2.65s"/><circle cx="889" cy="124" r="1.3" fill="#e8edf4" class="tw" style="animation-delay:2.12s"/><circle cx="653" cy="111" r="1" fill="#e8edf4" class="tw" style="animation-delay:0.45s"/><circle cx="560" cy="52" r="1" fill="#e8edf4" class="tw" style="animation-delay:1.98s"/><circle cx="476" cy="138" r="1" fill="#e8edf4" class="tw" style="animation-delay:0.79s"/><circle cx="472" cy="51" r="1.6" fill="#e8edf4" class="tw" style="animation-delay:1.60s"/><circle cx="782" cy="95" r="1" fill="#e8edf4" class="tw" style="animation-delay:2.07s"/>
+    <g transform="translate(548,40)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path class="draw" stroke="#ffa33a" stroke-width="2.2" d="M10 230 L330 230"/>
+      <path class="draw" stroke="#ffa33a" stroke-width="2.2" d="M40 230 L40 120 Q40 70 90 62 L250 62 Q300 70 300 120 L300 230"/>
+      <path class="draw d2" stroke="#ffa33a" stroke-width="2.4" d="M120 230 L120 140 Q120 92 170 58 Q220 92 220 140 L220 230"/>
+      <path class="draw d2" stroke="#a98bff" stroke-width="1.6" d="M136 230 L136 146 Q136 108 170 84 Q204 108 204 146 L204 230"/>
+      <path class="draw d3" stroke="#ffa33a" stroke-width="2" d="M150 58 L150 34 Q170 4 190 34 L190 58 M170 4 L170 -14"/>
+      <circle class="draw d3" stroke="#ffa33a" stroke-width="1.6" cx="170" cy="-18" r="4"/>
+      <path class="draw d3" stroke="#a98bff" stroke-width="1.4" d="M60 230 L60 140 Q60 118 78 112 Q96 118 96 140 L96 230 M244 230 L244 140 Q244 118 262 112 Q280 118 280 140 L280 230"/>
+      <path class="draw d4" stroke="#ffa33a" stroke-width="1.8" d="M18 230 L18 92 M8 92 L28 92 L18 70 Z M322 230 L322 92 M312 92 L332 92 L322 70 Z"/>
+      <path class="draw d4" stroke="#a98bff" stroke-width="1.2" d="M60 62 L60 44 Q70 32 80 44 L80 62 M260 62 L260 44 Q270 32 280 44 L280 62 M110 62 L110 50 Q117 42 124 50 L124 62 M216 62 L216 50 Q223 42 230 50 L230 62"/>
+      <ellipse class="glow" cx="170" cy="232" rx="150" ry="6" fill="#ffa33a" stroke="none" opacity=".4"/>
+    </g>
+    <g class="rise" style="animation-delay:.2s"><text x="44" y="70" class="mono" font-size="13" fill="#8b97a8">~/lucknow  ·  26.85°N 80.95°E  ·  he/him</text></g>
+    <g class="rise" style="animation-delay:.5s"><text x="42" y="132" class="sans ink" font-size="54" font-weight="800" letter-spacing="-1.5">Priyanshu Jha</text></g>
+    <g class="rise" style="animation-delay:.9s"><text x="44" y="170" class="sans" font-size="19" font-weight="600" fill="#ffa33a">Developer Relations · Community · AI tooling</text></g>
+    <g class="rise" style="animation-delay:1.3s"><text x="44" y="226" class="mono" font-size="15" fill="#8b97a8">&gt;</text></g>
+    <text x="70" y="226" class="mono cyc" font-size="15" fill="#2fe3c4" style="animation-delay:0s">co-organizing AI Community Lucknow</text><text x="70" y="226" class="mono cyc" font-size="15" fill="#2fe3c4" style="animation-delay:4s">maintaining Mutiny, open source</text><text x="70" y="226" class="mono cyc" font-size="15" fill="#2fe3c4" style="animation-delay:8s">looking for DevRel / community roles</text>
+    <rect x="44" y="244" width="9" height="2" fill="#2fe3c4" class="cur"/>
+    </svg>
