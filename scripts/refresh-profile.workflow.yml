@@ -1,0 +1,34 @@
+name: Refresh profile data
+
+# Regenerates the data-driven SVGs (departures board, project-card stats,
+# Mutiny contributor count, live totals) from the GitHub API once a day.
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 06:00 IST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild SVGs from live data
+        run: python3 scripts/build_profile_svgs.py --refresh
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add assets/v2
+          git diff --cached --quiet && echo "no changes" && exit 0
+          git commit -m "chore: refresh live profile data"
+          git pull --rebase -q && git push

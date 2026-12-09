@@ -1,0 +1,67 @@
+{
+ "updated": "09 Dec 2026",
+ "repos": [
+  {
+   "name": "linkedin-scrapper",
+   "pushed_at": "2026-12-08T18:09:59Z",
+   "language": "HTML"
+  },
+  {
+   "name": "mutiny",
+   "pushed_at": "2026-12-08T03:29:58Z",
+   "language": "Python"
+  },
+  {
+   "name": "RoboProbe",
+   "pushed_at": "2026-12-07T00:45:44Z",
+   "language": "Python"
+  },
+  {
+   "name": "bursar",
+   "pushed_at": "2026-12-06T17:18:00Z",
+   "language": "TypeScript"
+  },
+  {
+   "name": "droid-night-before",
+   "pushed_at": "2026-12-04T18:46:01Z",
+   "language": "Shell"
+  },
+  {
+   "name": "gingerbread-village",
+   "pushed_at": "2026-12-04T18:16:30Z",
+   "language": "HTML"
+  }
+ ],
+ "mutiny": {
+  "stars": 2,
+  "forks": 9,
+  "language": "Python",
+  "external_contributors": 11
+ },
+ "cards": {
+  "leanci": {
+   "stars": 1,
+   "forks": 0,
+   "language": "Python",
+   "pushed": "01 Aug"
+  },
+  "lucknowstartupmap": {
+   "stars": 0,
+   "forks": 0,
+   "language": "JavaScript",
+   "pushed": "30 Aug"
+  },
+  "linkedin-scrapper": {
+   "stars": 3,
+   "forks": 0,
+   "language": "HTML",
+   "pushed": "08 Dec"
+  }
+ },
+ "totals": {
+  "repos": 33,
+  "stars": 12,
+  "merged_prs_elsewhere": 13,
+  "contributions_12mo": 2488
+ }
+}

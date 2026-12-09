@@ -20,7 +20,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/v2/boot-dark.svg">
-  <img src="assets/v2/boot-light.svg" width="100%" alt="Boot log: Developer Relations, Community and Developer Advocacy. Co-organizer of AI Community Lucknow and Lucknow AI Labs since Aug 2025. 15+ developer events. 7,000+ Commudle members and 3,000+ LinkedIn followers. Lucknow AI Labs Fellow, Jun to Jul 2026. Mutiny: 11 external contributors, 1st Place Overall at Iris Hacks IV. Backend Development Intern at Eka.Care, Jan to Mar 2026. B.Tech CSE (AI and Data Science), KMCLU, 2023 to 2027. Open to DevRel, community and developer advocacy roles.">
+  <img src="assets/v2/boot-light.svg" width="100%" alt="Boot log: Developer Relations, Community and Developer Advocacy. Co-organizer of AI Community Lucknow and Lucknow AI Labs since Aug 2025. 15+ developer events. 7,000+ Commudle members and 3,000+ LinkedIn followers. Lucknow AI Labs Fellow, Jun to Jul 2026. Mutiny: external contributors, 1st Place Overall at Iris Hacks IV. Backend Development Intern at Eka.Care, Jan to Mar 2026. B.Tech CSE (AI and Data Science), KMCLU, 2023 to 2027. Open to DevRel, community and developer advocacy roles.">
 </picture>
 
 ### `01` &nbsp;things I build and maintain
@@ -28,7 +28,7 @@
 <p align="center">
   <a href="https://github.com/CodewithJha/mutiny"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/v2/mutiny-dark.svg">
-    <img src="assets/v2/mutiny-light.svg" width="400" alt="Mutiny: behavioral fuzz testing for AI agents. 11 external contributors. 1st Place Overall, Iris Hacks IV.">
+    <img src="assets/v2/mutiny-light.svg" width="400" alt="Mutiny: behavioral fuzz testing for AI agents, with live star, fork and contributor counts. 1st Place Overall, Iris Hacks IV.">
   </picture></a>
   <a href="https://github.com/CodewithJha/leanci"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/v2/leanci-dark.svg">
@@ -60,7 +60,7 @@
 
 ### `04` &nbsp;what just left the station
 
-<img src="assets/v2/departures.svg" width="100%" alt="Railway-style departures board listing my most recently pushed public repositories">
+<img src="assets/v2/departures.svg" width="100%" alt="Railway-style departures board: live totals (repos, stars, merged PRs in other projects, contributions) and my most recently pushed public repositories">
 
 <br>
 
@@ -68,6 +68,6 @@
   <sub>
     Looking for <b>Developer Relations</b>, <b>Community</b> and <b>Developer Advocacy</b> roles ·
     say hi on <a href="https://x.com/Codewithjha">X</a> or <a href="mailto:priyanshujha254@gmail.com">email</a><br>
-    every animation here is a hand-written SVG in <a href="assets/v2">assets/v2</a>, built by <a href="scripts/build_profile_svgs.py">one Python script</a>
+    every animation here is a hand-written SVG in <a href="assets/v2">assets/v2</a>, built by <a href="scripts/build_profile_svgs.py">one Python script</a> · repo stats are pulled from the GitHub API
   </sub>
 </div>
