@@ -34,14 +34,21 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/v2/leanci-dark.svg">
     <img src="assets/v2/leanci-light.svg" width="400" alt="LeanCI: dependency-aware AI PR review as a GitHub Action. One measured PR went from 22,601 to 9,405 tokens of review context. Social Blitz Prize Winner.">
   </picture></a>
-  <a href="https://github.com/CodewithJha/lucknowstartupmap"><picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/startup-map-dark.svg">
-    <img src="assets/v2/startup-map-light.svg" width="400" alt="Lucknow Startup Map: 148+ Lucknow organizations in one interactive map.">
+  <a href="https://github.com/CodewithJha/zwischenzug"><picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/v2/zwischenzug-dark.svg">
+    <img src="assets/v2/zwischenzug-light.svg" width="400" alt="Zwischenzug: after a Lichess loss, your next game unlocks when your pulse settles back near your own baseline. Electron and TypeScript app using the Presage SmartSpectra SDK. Winner, Best Overall Human-Sensing Experience, DEV Presage SmartSpectra SDK Challenge.">
   </picture></a>
   <a href="https://github.com/CodewithJha/linkedin-scrapper"><picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/v2/linkedin-scrapper-dark.svg">
     <img src="assets/v2/linkedin-scrapper-light.svg" width="400" alt="LinkedIn Scrapper: open-source job pipeline, Playwright search to CSV exports.">
   </picture></a>
+</p>
+
+<p align="center">
+  <sub>🏆 <b>Zwischenzug</b> won <b>Best Overall Human-Sensing Experience</b> in the DEV Presage SmartSpectra SDK Challenge ·
+  <a href="https://dev.to/devteam/congrats-to-the-presage-smartspectra-sdk-challenge-winners-563b">winners post</a> ·
+  <a href="https://dev.to/priyanshu_jha_eee132b17e5/zwischenzug-your-next-lichess-game-unlocks-when-your-pulse-settles-4d44">my submission and demo video</a> ·
+  <a href="https://github.com/CodewithJha/zwischenzug">code</a></sub>
 </p>
 
 ### `02` &nbsp;the community I help run
