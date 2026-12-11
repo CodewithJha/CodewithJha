@@ -411,26 +411,24 @@ def card_leanci(t):
 def card_zwischenzug(t):
     """Zwischenzug: DEV Presage SmartSpectra SDK Challenge winner (Best Overall Human-Sensing Experience).
     Numbers shown (79.4 bpm after the loss, 77.5 bpm baseline) come from the demo in the submission post."""
-    a = t["teal"]; gold = t["saffron"]; bad = t["rose"]
+    a = t["teal"]; bad = t["rose"]
     css = ("@keyframes lk{0%,46%{opacity:1}54%,100%{opacity:0}}@keyframes ul{0%,46%{opacity:0}54%,100%{opacity:1}}"
            ".s1{animation:lk 9s infinite}.s2{animation:ul 9s infinite;opacity:0}"
            f"@keyframes body{{0%,46%{{fill:{bad}}}54%,100%{{fill:{a}}}}}.lockbody{{animation:body 9s infinite}}"
            ".ecg{stroke-dasharray:420;stroke-dashoffset:420;animation:ecg 3s linear infinite}"
            "@keyframes ecg{0%{stroke-dashoffset:420}70%,100%{stroke-dashoffset:0}}"
-           ".beat{transform-origin:172px 8px;animation:beat 1s ease-in-out infinite}@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.35)}}"
-           ".sheen{animation:sheen 5s ease-in-out infinite}@keyframes sheen{0%,55%{transform:translateX(-120px)}100%{transform:translateX(420px)}}"
-           ".trophy{animation:tro 3.2s ease-in-out infinite;transform-origin:44px 232px}@keyframes tro{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}")
+           ".beat{transform-origin:172px 8px;animation:beat 1s ease-in-out infinite}@keyframes beat{0%,100%{transform:scale(1)}15%{transform:scale(1.35)}}")
     # --- pulse panel (right) and lock (left), designed in card coordinates
-    px, py, pw, ph = 226, 142, 188, 58
-    mid = py + 25
+    px, py, pw, ph = 222, 162, 192, 76
+    mid = py + 42
     band = (f'<rect x="{px+1}" y="{mid-6}" width="{pw-2}" height="12" fill="{a}" opacity=".13"/>'
             f'<path d="M{px+1} {mid-6}H{px+pw-1}M{px+1} {mid+6}H{px+pw-1}" stroke="{a}" stroke-opacity=".5" stroke-dasharray="3 3"/>')
     # ECG: calm-ish beats; stroke draws left to right
     d = f"M{px+8} {mid}"
     x = px + 8
     for i in range(5):
-        amp = 15 - i * 2
-        d += f" H{x+10} l4 -{amp} l5 {amp+8} l4 -{8} l3 0 H{x+34}"
+        amp = 26 - i * 4
+        d += f" H{x+10} l4 -{amp} l5 {amp+12} l4 -{12} l3 0 H{x+34}"
         x += 36
     d += f" H{px+pw-8}"
     art = (f'<g clip-path="url(#zc)">'
@@ -441,7 +439,7 @@ def card_zwischenzug(t):
            f'<text class="mono s1" x="{px+10}" y="{py+ph-7}" font-size="11" font-weight="700" fill="{bad}">79.4 bpm</text>'
            f'<text class="mono s2" x="{px+10}" y="{py+ph-7}" font-size="11" font-weight="700" fill="{a}">in band</text>')
     # padlock (left)
-    lx, ly = 30, 150
+    lx, ly = 30, 178
     art += (f'<g class="s1"><path d="M{lx+7} {ly+20}V{ly+11}a9 9 0 0 1 18 0V{ly+20}" fill="none" stroke="{t["ink"]}" stroke-width="3.2" stroke-linecap="round"/></g>'
             f'<g class="s2"><path d="M{lx+7} {ly+20}V{ly+11}a9 9 0 0 1 18 0V{ly+14}" fill="none" stroke="{t["ink"]}" stroke-width="3.2" stroke-linecap="round" transform="translate(0,-5)"/></g>'
             f'<rect class="lockbody" x="{lx}" y="{ly+19}" width="32" height="25" rx="5" fill="{bad}"/>'
@@ -449,22 +447,11 @@ def card_zwischenzug(t):
             f'<text class="mono s1" x="{lx+44}" y="{ly+26}" font-size="11.5" font-weight="700" fill="{bad}">NEXT GAME LOCKED</text>'
             f'<text class="mono s2" x="{lx+44}" y="{ly+26}" font-size="11.5" font-weight="700" fill="{a}">UNLOCKED BY PULSE</text>'
             f'<text x="{lx+44}" y="{ly+41}" class="mono" font-size="9.5" fill="{t["muted"]}">camera off while playing</text>')
-    # winner ribbon
-    ry, rh = 210, 40
-    art += (f'<clipPath id="zr"><rect x="26" y="{ry}" width="388" height="{rh}" rx="12"/></clipPath>'
-            f'<rect x="26" y="{ry}" width="388" height="{rh}" rx="12" fill="{gold}" fill-opacity=".14" stroke="{gold}" stroke-opacity=".75"/>'
-            f'<g clip-path="url(#zr)"><rect class="sheen" x="0" y="{ry}" width="46" height="{rh}" fill="{gold}" opacity=".18" transform="skewX(-20)"/></g>'
-            # vector trophy
-            f'<g class="trophy" fill="none" stroke="{gold}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
-            f'<path d="M36 219h16v8a8 8 0 0 1-16 0z" fill="{gold}" fill-opacity=".3"/><path d="M36 221h-4a4 4 0 0 0 4 6M52 221h4a4 4 0 0 1-4 6"/>'
-            f'<path d="M44 235v4M39 240h10"/></g>'
-            f'<text x="66" y="{ry+16}" class="mono" font-size="9.5" fill="{gold}" letter-spacing="1" font-weight="700">DEV · PRESAGE SMARTSPECTRA SDK CHALLENGE</text>'
-            f'<text x="66" y="{ry+32}" class="sans ink" font-size="13" font-weight="800">Winner: Best Overall Human-Sensing Experience</text>')
     art = f'<defs><clipPath id="zc"><rect x="{px}" y="{py}" width="{pw}" height="{ph}" rx="10"/></clipPath></defs>' + art
     art = f'<g transform="translate(102,-40)">{art}</g>'   # card_shell shifts art by (-102,40); art above is in card coordinates
-    return card_shell(t, a, f"{_c('zwischenzug')['language'].upper() or 'TYPESCRIPT'} · ELECTRON · SMARTSPECTRA SDK", "Zwischenzug",
+    return card_shell(t, a, f"{_c('zwischenzug')['language'].upper() or 'TYPESCRIPT'} · SMARTSPECTRA", "Zwischenzug",
                       ["After a Lichess loss, your next game", "unlocks when your pulse settles back", "near your own baseline."],
-                      _foot('zwischenzug'), art, css)
+                      _foot('zwischenzug'), art, css, "🏆 DEV PRESAGE WINNER")
 
 def card_scraper(t):
     a = t["violet"]
